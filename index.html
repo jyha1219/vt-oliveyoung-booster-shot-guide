@@ -684,6 +684,12 @@ body::before{background:linear-gradient(90deg,var(--m-pink) 0 20%,var(--m-lgreen
 .flow p{margin-top:12px;font-size:14.5px;line-height:1.5;color:var(--ink2)}
 .flow .osb{margin-top:12px}
 .flow .oso{display:block;font-size:14px;line-height:1.35}
+.ph2 figure{margin:0;display:flex;flex-direction:column;min-width:0}
+.ph2 figcaption{flex:1;display:grid;place-items:center;text-align:center;margin-top:6px;padding:9px 6px;min-height:52px;border-radius:12px;background:#111317;color:#fff;font-size:13px;font-weight:800;line-height:1.25;overflow-wrap:normal}
+.first{margin-top:12px;padding:11px 14px;border-radius:12px;background:#111317;color:#fff;font-size:18px;font-weight:850;line-height:1.25}
+.first b{display:block;color:#f2c14e;font-size:11px;letter-spacing:.12em;margin-bottom:3px}
+.key{display:flex;gap:10px;align-items:center;margin-top:10px;font-size:14.5px;line-height:1.4;color:var(--ink2)}
+.key i{flex:none;font-style:normal;font-weight:800;font-size:13px;color:#fff;background:#111317;border-radius:8px;padding:5px 9px}
 .end{display:grid;gap:14px;margin:18px 0 30px}
 .end .capbox{margin:0}
 .end .nlist{margin-top:14px;gap:9px}
@@ -720,28 +726,23 @@ body::before{background:linear-gradient(90deg,#1f6e61,#3fc4b1,#d5dee6)!important
 </div></section>
 
 <section class="sec" id="flow"><div class="wrap">
- <h2 class="sh">CONTENT FLOW</h2><p class="sh-sub">Review-style video · TikTok / Reels. Use your own words and style!</p>
+ <h2 class="sh">CONTENT FLOW</h2><p class="sh-sub">Review-style video · TikTok / Reels. Use your own style!</p><p class="key"><i>Aa</i><span><b>Black box = on-screen text for that shot.</b> Please use all of them, one per shot.</span></p>
  <ol class="flow">
-  <li class="w4"><div class="fh"><i>1</i><h4>Hook: show your “before”</h4></div>
-   <div class="ph2"><img src="img/b1_eye.jpg" alt="Pointing at under-eye lines"><img src="img/b2_forehead.jpg" alt="Pointing at forehead lines"><img src="img/b3_smile.jpg" alt="Close-up of smile lines"><img src="img/b4_lips.jpg" alt="Pointing the Booster Shot tip at bare lips"></div>
-   <div class="tx"><p><b>Bare skin, nothing applied yet.</b> Quick close-ups (about 3 seconds total): point at each area, one by one.</p>
-   <div class="osb"><b>ON-SCREEN TEXT</b><div class="oso">Thinking about Botox? 👀</div><div class="oso">Under-eye lines? Forehead lines? Smile lines?</div><div class="oso">Anywhere you want a plumper look</div></div></div></li>
+  <li class="w4"><div class="fh"><i>1</i><h4>Hook: show your “before”</h4></div><div class="first"><b>OPEN WITH THIS TEXT</b>How Botox should look in your 20s</div>
+   <div class="ph2"><figure><img src="img/b1_eye.jpg" alt="Pointing at under-eye area"><figcaption>Under-eye depuff?</figcaption></figure><figure><img src="img/b2_forehead.jpg" alt="Pointing at forehead lines"><figcaption>Forehead wrinkles?</figcaption></figure><figure><img src="img/b3_smile.jpg" alt="Close-up of smile lines"><figcaption>Smile lines?</figcaption></figure><figure><img src="img/b4_lips.jpg" alt="Pointing the Booster Shot tip at bare lips"><figcaption>Lip lines?</figcaption></figure></div>
+   <p><b>Bare skin, nothing applied yet.</b> Quick close-ups (about 3 seconds total): point at each area, one by one.</p></li>
   <li class="w3"><div class="fh"><i>2</i><h4>Dot the Booster Shot</h4></div>
-   <div class="ph2"><img src="img/s2_forehead.jpg" alt="Applying a small dot to forehead lines"><img src="img/s2_dots.jpg" alt="Small dots under the eye and on the smile line"><img src="img/s2_lips.jpg" alt="Small dots on the lips"></div>
-   <div class="tx"><p><b>Tiny dots only,</b> on the same areas you just showed.</p>
-   <div class="osb"><b>ON-SCREEN TEXT</b><div class="oso">VT PDRN Reedle Shot Booster Shot 100</div><div class="oso">5% Volufiline = plumper look</div></div></div></li>
+   <div class="ph2"><figure><img src="img/s2_forehead.jpg" alt="Applying a small dot to forehead lines"><figcaption>5% Volufiline = instant plump</figcaption></figure><figure><img src="img/s2_dots.jpg" alt="Small dots under the eye and on the smile line"><figcaption>Peptides + Ginseng PDRN</figcaption></figure><figure><img src="img/s2_lips.jpg" alt="Small dots on the lips"><figcaption>VT PDRN Reedle Shot Booster Shot 100</figcaption></figure></div>
+   <p><b>Tiny dots only,</b> on the same areas you just showed. Change the text as you move to the next area.</p></li>
   <li class="one"><div class="fh"><i>3</i><h4>Show your full face</h4></div>
-   <div class="ph2"><img src="img/s1_hook.jpg" alt="Creator with Booster Shot dots on the face, holding the tube"></div>
-   <div class="tx"><p><b>All dots on.</b> Hold up the Booster Shot next to your face, then gently pat it in.</p>
-   <div class="osb"><b>ON-SCREEN TEXT</b><div class="oso">How Botox should look in your 20s</div></div></div></li>
+   <div class="ph2"><figure><img src="img/s1_hook.jpg" alt="Creator with Booster Shot dots on the face, holding the tube"><figcaption>Anywhere you want a plumper look</figcaption></figure></div>
+   <p><b>All dots on.</b> Hold up the Booster Shot next to your face, then gently pat it in.</p></li>
   <li class="w3"><div class="fh"><i>4</i><h4>“Aftercare” Essence</h4></div>
-   <div class="ph2"><img src="img/s3_milky.jpg" alt="Milky PDRN Essence stripes on the face"><img src="img/s3_absorb.jpg" alt="Patting the essence into the skin"></div>
-   <div class="tx"><p>Botox needs good aftercare. <b>So does your Booster Shot.</b> Layer the essence all over to lock in moisture.</p>
-   <div class="osb"><b>ON-SCREEN TEXT</b><div class="oso">Never skip the aftercare 🤍</div><div class="oso">Milky texture. Light but deeply hydrating</div></div></div></li>
+   <div class="ph2"><figure><img src="img/s3_milky.jpg" alt="Milky PDRN Essence stripes on the face"><figcaption>Milky texture. Light but deeply hydrating</figcaption></figure><figure><img src="img/s3_absorb.jpg" alt="Patting the essence into the skin"><figcaption>Never skip the aftercare 🤍</figcaption></figure></div>
+   <p>Botox needs good aftercare. <b>So does your Booster Shot.</b> Layer the essence all over to lock in moisture.</p></li>
   <li class="one"><div class="fh"><i>5</i><h4>Final look</h4></div>
-   <div class="ph2"><img src="img/s4_glow.jpg" alt="Smooth glowing skin after the routine"></div>
-   <div class="tx"><p>Close-up of your <b>plump, glowy skin</b> in natural light.</p>
-   <div class="osb"><b>ON-SCREEN TEXT</b><div class="oso">Fuller look, no needles</div></div></div></li>
+   <div class="ph2"><figure><img src="img/s4_glow.jpg" alt="Smooth glowing skin after the routine"><figcaption>Fuller look, no needles</figcaption></figure></div>
+   <p>Close-up of your <b>plump, glowy skin</b> in natural light.</p></li>
  </ol>
  <div class="end">
   <div class="capbox"><h2 class="notes-h">PLEASE NOTE</h2><ul class="nlist">
