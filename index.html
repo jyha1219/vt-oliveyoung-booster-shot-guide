@@ -672,8 +672,8 @@ body::before{background:linear-gradient(90deg,var(--m-pink) 0 20%,var(--m-lgreen
 .pc ul{list-style:none;margin-top:12px;display:grid;gap:7px;font-size:15px;line-height:1.4;color:var(--ink2)}
 .pc li::before{content:"✓";color:#2e8a7c;font-weight:900;margin-right:8px}
 .al{font-size:11.5px;font-weight:800;letter-spacing:.1em;color:var(--ink3);margin-top:16px}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
-.chips span{font-size:13px;font-weight:700;padding:6px 11px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px rgba(46,122,110,.3)}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
+.chips span{font-size:13px;font-weight:700;padding:6px 9px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px rgba(46,122,110,.3)}
 .flow{list-style:none;display:grid;gap:14px;margin-top:18px}
 .flow li{background:#fff;border-radius:var(--r-lg);box-shadow:var(--shadow);padding:16px;min-width:0}
 .fh{display:flex;gap:10px;align-items:center}
@@ -693,9 +693,10 @@ body::before{background:linear-gradient(90deg,var(--m-pink) 0 20%,var(--m-lgreen
 #product{padding-left:0!important;padding-right:0!important}
 .hero .sub{max-width:none}
 body::before{background:linear-gradient(90deg,#1f6e61,#3fc4b1,#d5dee6)!important}
-@media (max-width:559px){.pc{padding:18px;gap:16px}.pc.main img{height:290px}.pc img{height:165px}.flow li.one .ph2{grid-auto-columns:62%;justify-content:center}}
-@media (min-width:640px){.flow{grid-template-columns:1fr 1fr}.end{grid-template-columns:1fr 1fr}}
-@media (min-width:900px){.duo{grid-template-columns:1.7fr 1fr}.flow{grid-template-columns:1fr 1.75fr 1.75fr 1fr;gap:12px}.flow li{padding:14px}.pc:not(.main){align-content:center}}
+@media (max-width:559px){.pc{padding:18px;gap:16px}.pc.main img{height:290px}.pc img{height:165px}.flow li.w4 .ph2{grid-auto-flow:row;grid-template-columns:1fr 1fr}}
+.flow li.one{display:grid;grid-template-columns:42% 1fr;column-gap:14px;align-content:start}.flow li.one .fh{grid-column:1/-1}
+@media (min-width:640px){.end{grid-template-columns:1fr 1fr}}
+@media (min-width:900px){.duo{grid-template-columns:1.7fr 1fr}.flow{grid-template-columns:repeat(28,1fr);gap:12px}.flow li{grid-column:span 9}.flow li.w4{grid-column:span 16}.flow li.w3{grid-column:span 12}.flow li.one{grid-column:span 8}.flow li.w3~.w3{grid-column:span 12;display:grid;grid-template-columns:55% 1fr;column-gap:14px;align-content:start}.flow li.w3~.w3 .fh{grid-column:1/-1}.pc:not(.main){align-content:center}}
 </style></head><body>
 <div class="amb" aria-hidden="true"></div>
 <nav class="nav" aria-label="Guide"><a class="brand" href="#home">VT COSMETICS <span>· BOOSTER SHOT CREATOR GUIDE</span></a><span class="conf">CONFIDENTIAL</span></nav>
@@ -712,7 +713,7 @@ body::before{background:linear-gradient(90deg,#1f6e61,#3fc4b1,#d5dee6)!important
   <div class="pc main"><img src="img/p_booster.png" alt="VT PDRN Reedle Shot Booster Shot 100 tube">
    <div><span class="bdg">★ MAIN · NEW</span><h3>PDRN Reedle Shot<br>Booster Shot 100</h3><p>Targeted volume &amp; firming care</p>
     <ul><li><b>5% Volufiline</b> for a plumper look</li><li><b>PDRN + Reedle Shot</b> for firmer-looking skin</li><li><b>Precision tip</b> for fine lines and hollow areas</li></ul>
-    <div class="al">WHERE TO DOT</div><div class="chips"><span>Under eyes</span><span>Smile lines</span><span>Forehead lines</span><span>Neck lines</span><span>Side cheeks</span></div></div></div>
+    <div class="al">WHERE TO DOT</div><div class="chips"><span>Under eyes</span><span>Smile lines</span><span>Forehead lines</span><span>Neck lines</span><span>Side cheeks</span><span>Lips</span></div></div></div>
   <div class="pc"><img src="img/p_essence.png" alt="VT PDRN Essence 100 bottle">
    <div><span class="bdg">PAIR WITH</span><h3>PDRN Essence 100</h3><p>Milky, lightweight hydration. The perfect “aftercare” step.</p></div></div>
  </div>
@@ -721,22 +722,26 @@ body::before{background:linear-gradient(90deg,#1f6e61,#3fc4b1,#d5dee6)!important
 <section class="sec" id="flow"><div class="wrap">
  <h2 class="sh">CONTENT FLOW</h2><p class="sh-sub">Review-style video · TikTok / Reels. Use your own words and style!</p>
  <ol class="flow">
-  <li class="one"><div class="fh"><i>1</i><h4>Hook</h4></div>
+  <li class="w4"><div class="fh"><i>1</i><h4>Hook: show your “before”</h4></div>
+   <div class="ph2"><img src="img/b1_eye.jpg" alt="Pointing at under-eye lines"><img src="img/b2_forehead.jpg" alt="Pointing at forehead lines"><img src="img/b3_smile.jpg" alt="Close-up of smile lines"><img src="img/b4_lips.jpg" alt="Pointing the Booster Shot tip at bare lips"></div>
+   <div class="tx"><p><b>Bare skin, nothing applied yet.</b> Quick close-ups (about 3 seconds total): point at each area, one by one.</p>
+   <div class="osb"><b>ON-SCREEN TEXT</b><div class="oso">Thinking about Botox? 👀</div><div class="oso">Under-eye lines? Forehead lines? Smile lines?</div><div class="oso">Anywhere you want a plumper look</div></div></div></li>
+  <li class="w3"><div class="fh"><i>2</i><h4>Dot the Booster Shot</h4></div>
+   <div class="ph2"><img src="img/s2_forehead.jpg" alt="Applying a small dot to forehead lines"><img src="img/s2_dots.jpg" alt="Small dots under the eye and on the smile line"><img src="img/s2_lips.jpg" alt="Small dots on the lips"></div>
+   <div class="tx"><p><b>Tiny dots only,</b> on the same areas you just showed.</p>
+   <div class="osb"><b>ON-SCREEN TEXT</b><div class="oso">VT PDRN Reedle Shot Booster Shot 100</div><div class="oso">5% Volufiline = plumper look</div></div></div></li>
+  <li class="one"><div class="fh"><i>3</i><h4>Show your full face</h4></div>
    <div class="ph2"><img src="img/s1_hook.jpg" alt="Creator with Booster Shot dots on the face, holding the tube"></div>
-   <p>Show your face with the <b>dots already on</b>. Hold up the Booster Shot.</p>
-   <div class="osb"><b>ON-SCREEN TEXT</b><div class="oso">How Botox should look in your 20s</div></div></li>
-  <li class=""><div class="fh"><i>2</i><h4>Dot the Booster Shot</h4></div>
-   <div class="ph2"><img src="img/s2_forehead.jpg" alt="Applying a small dot to forehead lines"><img src="img/s2_dots.jpg" alt="Small dots under the eye and on the smile line"></div>
-   <p><b>Tiny dots only.</b> Name each area as you go, then gently pat in.</p>
-   <div class="osb"><b>ON-SCREEN TEXT</b><div class="oso">forehead lines · under eyes · smile lines</div><div class="oso">5% Volufiline = plumper look</div></div></li>
-  <li class=""><div class="fh"><i>3</i><h4>“Aftercare” Essence</h4></div>
+   <div class="tx"><p><b>All dots on.</b> Hold up the Booster Shot next to your face, then gently pat it in.</p>
+   <div class="osb"><b>ON-SCREEN TEXT</b><div class="oso">How Botox should look in your 20s</div></div></div></li>
+  <li class="w3"><div class="fh"><i>4</i><h4>“Aftercare” Essence</h4></div>
    <div class="ph2"><img src="img/s3_milky.jpg" alt="Milky PDRN Essence stripes on the face"><img src="img/s3_absorb.jpg" alt="Patting the essence into the skin"></div>
-   <p>Botox needs good aftercare. <b>So does your Booster Shot.</b> Layer the essence all over to lock in moisture.</p>
-   <div class="osb"><b>ON-SCREEN TEXT</b><div class="oso">Never skip the aftercare 🤍</div><div class="oso">Milky texture. Light but deeply hydrating</div></div></li>
-  <li class="one"><div class="fh"><i>4</i><h4>Final look</h4></div>
+   <div class="tx"><p>Botox needs good aftercare. <b>So does your Booster Shot.</b> Layer the essence all over to lock in moisture.</p>
+   <div class="osb"><b>ON-SCREEN TEXT</b><div class="oso">Never skip the aftercare 🤍</div><div class="oso">Milky texture. Light but deeply hydrating</div></div></div></li>
+  <li class="one"><div class="fh"><i>5</i><h4>Final look</h4></div>
    <div class="ph2"><img src="img/s4_glow.jpg" alt="Smooth glowing skin after the routine"></div>
-   <p>Close-up of your <b>plump, glowy skin</b> in natural light.</p>
-   <div class="osb"><b>ON-SCREEN TEXT</b><div class="oso">Fuller look, no needles</div></div></li>
+   <div class="tx"><p>Close-up of your <b>plump, glowy skin</b> in natural light.</p>
+   <div class="osb"><b>ON-SCREEN TEXT</b><div class="oso">Fuller look, no needles</div></div></div></li>
  </ol>
  <div class="end">
   <div class="capbox"><h2 class="notes-h">PLEASE NOTE</h2><ul class="nlist">
