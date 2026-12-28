@@ -692,6 +692,7 @@ body::before{background:linear-gradient(90deg,var(--m-pink) 0 20%,var(--m-lgreen
 .key i{flex:none;font-style:normal;font-weight:800;font-size:13px;color:#fff;background:#111317;border-radius:8px;padding:5px 9px}
 .end{display:grid;gap:14px;margin:18px 0 30px}
 .end .capbox{margin:0}
+.capbox .tags{margin-top:8px}
 .end .nlist{margin-top:14px;gap:9px}
 .end .nlist li{font-size:15px;line-height:1.5}
 .capbox .notes-h{margin-bottom:0}
@@ -752,16 +753,19 @@ html,body{background:#fafcf5!important}
  </ol>
  <div class="end">
   <div class="capbox"><h2 class="notes-h">PLEASE NOTE</h2><ul class="nlist">
-   <li><b>Keep it organic.</b> Don’t mention Olive Young or the launch in your video.</li>
+   <li><b>Keep it organic.</b> Don’t mention Olive Young or the launch in the video. Olive Young goes in the caption only.</li>
    <li><b>Booster Shot is the star.</b> The essence is the supporting step.</li>
    <li><b>“Botox” is just a fun comparison.</b> Don’t say it works like or replaces Botox, and don’t use it right after a real procedure.</li></ul></div>
-  <div class="capbox"><div class="caprow"><h4>REQUIRED MENTION &amp; HASHTAGS</h4><button id="copyAll" type="button"><span class="lbl">Copy</span></button></div><div class="tags"><span class="tag">@vtcosmetics_global</span> <span class="tag">#vtcosmetics</span> <span class="tag">#pdrn</span> <span class="tag">#reedleshot</span> <span class="tag">#boostershot</span> <span class="tag">#volufiline</span> <span class="tag">#kbeauty</span> </div></div>
+  <div class="capbox"><div class="caprow"><h4>CAPTION · EXAMPLE</h4><button id="copyAll" type="button"><span class="lbl">Copy</span></button></div><p class="capt">How Botox should look in your 20s 🤍
+No needles, just tiny dots + PDRN aftercare.
+
+Now Available on Olive Young US</p><div class="al">REQUIRED MENTIONS &amp; HASHTAGS</div><div class="tags"><span class="tag">@vtcosmetics_global</span> <span class="tag">@oliveyoung_us</span> <span class="tag">#vtcosmetics</span> <span class="tag">#pdrn</span> <span class="tag">#reedleshot</span> <span class="tag">#boostershot</span> <span class="tag">#volufiline</span> <span class="tag">#glassskin</span> <span class="tag">#kbeauty</span> </div></div>
  </div>
 </div></section></main>
 <footer class="foot"><div class="wrap"><div class="rule" aria-hidden="true"></div><div class="c1">CONFIDENTIAL</div><p class="c2">This guide is for invited creators only. Please do not share it externally.</p><div class="c3">VT COSMETICS</div></div></footer>
 <script>
 document.getElementById('copyAll').addEventListener('click',function(){
-  var l=this.querySelector('.lbl'),t=[].map.call(document.querySelectorAll('.tag'),function(e){return e.textContent}).join(' ');
+  var l=this.querySelector('.lbl'),t=document.querySelector('.capt').innerText.trim()+'\n\n'+[].map.call(document.querySelectorAll('.tag'),function(e){return e.textContent}).join(' ');
   if(navigator.clipboard)navigator.clipboard.writeText(t).then(function(){l.textContent='Copied!';setTimeout(function(){l.textContent='Copy'},1600)});
 });
 </script></body></html>
